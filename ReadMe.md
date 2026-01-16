@@ -107,7 +107,7 @@ Exact method signatures are defined in the source code.
 
 ### Build Tool
 
-- Apache Maven 3.8+
+- Apache Maven 3.0+
 
 ### Dependencies
 
